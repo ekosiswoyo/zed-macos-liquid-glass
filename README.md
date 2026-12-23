@@ -10,6 +10,8 @@ A macOS-native theme family for [Zed](https://zed.dev/) designed around Apple Hu
 | **macOS Native Dark** | Dark | Frosted dark vibrancy frame + crisp solid macOS dark editor canvas |
 | **macOS Liquid Glass Light** | Light | Seamless full-window translucent frosted glass |
 | **macOS Liquid Glass Dark** | Dark | Seamless full-window translucent dark glass |
+| **macOS Liquid Glass Light (Clear)** | Light | Extra-translucent crystal-clear light glass |
+| **macOS Liquid Glass Dark (Clear)** | Dark | Extra-translucent crystal-clear dark glass |
 
 ---
 

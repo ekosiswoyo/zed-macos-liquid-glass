@@ -1,0 +1,7 @@
+id = "macos-liquid-glass-theme"
+name = "macOS Native & Liquid Glass Theme"
+version = "0.1.0"
+schema_version = 1
+authors = ["Eko Siswoyo <ekoputra351@gmail.com>"]
+description = "Native macOS themes with frosted vibrancy sidebar (Apple Music / Finder style) and full Liquid Glass variants for Light and Dark modes."
+repository = "https://github.com/ekosiswoyo/zed-macos-liquid-glass"
